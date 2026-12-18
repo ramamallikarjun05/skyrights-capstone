@@ -1,7 +1,7 @@
 # SkyRights — Baseline (Version 1)
 
 A citation-grounded question-answering assistant for US airline passenger-rights regulations.
-Capstone: upGrad *Bring Your Own Capstone*, Generative AI track — **Parupugalla Rama**.
+
 
 > **Status: Version 1 (Baseline).** This submission establishes a working, modular, reproducible end-to-end
 > system and its evaluation. The generative (LLM) layer, embeddings and re-ranking are planned for the final
