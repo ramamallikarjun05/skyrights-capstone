@@ -1,0 +1,11 @@
+# Core (needed for the default, fully offline baseline)
+rank-bm25==0.2.2
+PyYAML>=6.0
+pandas>=2.0
+matplotlib>=3.7
+
+# Testing
+pytest>=7.0
+
+# Optional: only needed for --backend ollama (local LLM). Not needed for the baseline.
+# requests>=2.31
