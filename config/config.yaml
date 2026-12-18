@@ -1,0 +1,31 @@
+# SkyRights baseline configuration. All paths are relative to the repository root.
+paths:
+  raw_xml: data/raw/ECFR-title14.xml
+  sections_csv: data/processed/airline_rules.csv
+  gold_questions: data/eval/gold_questions.csv
+  outputs_dir: outputs
+
+ingest:
+  parts: ["250", "254", "259", "260", "382", "399"]
+
+chunking:
+  chunk_words: 180        # target words per chunk
+  overlap_words: 40       # words shared between neighbouring chunks of one section
+  min_chunk_words: 25     # tiny tail chunks are merged into the previous one
+
+retrieval:
+  top_k: 5
+  heading_boost: 2        # heading is repeated N times in the indexed text (headings are very informative)
+
+generation:
+  backend: extractive     # "extractive" (offline, default) or "ollama" (local LLM, optional)
+  max_sentences: 3
+  # Refusal gate (answer "I will not guess" when evidence is weak). Values were chosen by looking at the
+  # score distribution of the 36 gold questions, so treat them as a starting point, not a validated setting.
+  min_coverage: 0.25           # top chunk must cover >= 25% of the question's IDF-weighted terms
+  max_unseen_terms: 2          # refuse if more than 2 question words never occur anywhere in the regulations
+  min_score: 4.0               # sanity floor on the top BM25 score
+  ollama:
+    url: http://localhost:11434/api/generate
+    model: qwen2.5:7b-instruct
+    timeout_s: 120

@@ -1,0 +1,16 @@
+{
+  "n_questions": 36,
+  "n_in_scope": 28,
+  "n_out_of_scope": 8,
+  "recall_at_1": 0.607,
+  "recall_at_3": 0.929,
+  "recall_at_5": 0.929,
+  "mrr": 0.744,
+  "citation_accuracy": 0.786,
+  "key_fact_accuracy": 0.786,
+  "faithfulness_sentence_support": 1.0,
+  "false_refusal_rate": 0.0,
+  "correct_refusal_rate": 0.875,
+  "median_latency_s": 0.0019,
+  "backend": "extractive"
+}

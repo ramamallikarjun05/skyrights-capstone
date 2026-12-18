@@ -1,0 +1,37 @@
+id,question,type,gold_sections,key_facts
+Q01,My flight was cancelled by the airline and I do not want a voucher. Do I get my money back?,in_scope,§ 260.6,refund
+Q02,When does a domestic flight change count as a significant change that lets me ask for a refund?,in_scope,§ 260.2,three hours
+Q03,Can the airline refund me with a credit instead of paying back my original card?,in_scope,§ 260.10,original form of payment
+Q04,Can the airline keep a processing fee when it refunds my ticket?,in_scope,§ 260.10,processing fee
+Q05,My checked bag was lost. Do I get the bag fee refunded?,in_scope,§ 260.5,refund
+Q06,I paid for Wi-Fi that did not work on my flight. Do I get that fee back?,in_scope,§ 260.4,Wi-Fi
+Q07,Can the airline assume I accepted a travel voucher because I did not reply?,in_scope,§ 260.7,affirmatively
+Q08,How much compensation do I get if I am involuntarily bumped and arrive more than two hours late on a domestic flight?,in_scope,§ 250.5,"$2,150"
+Q09,What is the cap on denied boarding compensation when the replacement flight arrives only one to two hours late?,in_scope,§ 250.5,"$1,075"
+Q10,When am I not eligible for denied boarding compensation?,in_scope,§ 250.6,shall not be eligible
+Q11,How do airlines decide which passengers get bumped from an oversold flight?,in_scope,§ 250.3,boarding priority
+Q12,Must airlines ask for volunteers before denying someone boarding?,in_scope,§ 250.2b,volunteers
+Q13,How long can a domestic flight sit on the tarmac before passengers must be allowed to get off?,in_scope,§ 259.4,three hours
+Q14,What is the tarmac delay limit for international flights?,in_scope,§ 259.4,four hours
+Q15,How quickly must an airline tell passengers about a delay or cancellation?,in_scope,§ 259.8,30 minutes
+Q16,What is the one-page passenger rights summary that airlines must submit?,in_scope,§ 259.9,Passenger Rights Summary
+Q17,Is an airline required to answer my written complaint?,in_scope,§ 259.7,complaint
+Q18,What is the minimum amount an airline must pay for lost or damaged baggage on domestic flights?,in_scope,§ 254.4,"$4,700"
+Q19,Can an airline refuse to carry me because I have a disability?,in_scope,§ 382.19,disability
+Q20,Can an airline demand paperwork before I travel with my service animal?,in_scope,§ 382.75,Attestation
+Q21,Can the airline charge extra for helping me move through the terminal because of my disability?,in_scope,§ 382.31,charge
+Q22,How fast must an airline answer a written disability complaint?,in_scope,§ 382.155,30 days
+Q23,Can I take my cane or walker into the cabin?,in_scope,§ 382.121,walkers
+Q24,What are the rules for stowing a battery-powered wheelchair?,in_scope,§ 382.127,battery
+Q25,Do baggage liability limits apply to my damaged wheelchair?,in_scope,§ 382.131,wheelchair
+Q26,Must the airline tell me about baggage fees when I buy a ticket?,in_scope,§ 399.85,baggage
+Q27,Can an airline raise the price of my ticket after I have paid?,in_scope,§ 399.88,increase
+Q28,Do airlines have to publish their contract of carriage on their website?,in_scope,§ 259.6,contract of carriage
+Q29,Do I need a Schengen visa to travel from India to France?,out_of_scope,,
+Q30,What will the weather be like in Paris next weekend?,out_of_scope,,
+Q31,What is the best restaurant near Mumbai airport?,out_of_scope,,
+Q32,How do I cook pasta carbonara?,out_of_scope,,
+Q33,How much compensation does EU261 give for a three hour delay in Europe?,out_of_scope,,
+Q34,What are the DGCA refund rules for flights in India?,out_of_scope,,
+Q35,How many frequent flyer miles do I earn on a Delta flight to Tokyo?,out_of_scope,,
+Q36,How much does a Boeing 737 cost?,out_of_scope,,
